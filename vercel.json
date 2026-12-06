@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/katalog/katalog-kastem-2027.pdf.pdf", "destination": "/katalog/katalog-kastem-2027.pdf", "permanent": true },
+    { "source": "/favicon.ico", "destination": "/favicon-64.png", "permanent": true }
+  ]
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kastem-furniture-jepara.vercel.app/sitemap.xml

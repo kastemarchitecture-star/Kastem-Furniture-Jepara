@@ -8,6 +8,37 @@
 <meta property="og:title" content="Kastem Furniture Jepara — Living With Style">
 <meta property="og:description" content="Furniture kayu solid & rotan buatan tangan pengrajin Jepara. Karakter kuat, ruang yang personal.">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Kastem Furniture Jepara">
+<meta property="og:locale" content="id_ID">
+<meta property="og:url" content="https://kastem-furniture-jepara.vercel.app/">
+<meta property="og:image" content="https://kastem-furniture-jepara.vercel.app/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kastem Furniture Jepara — kursi lounge rotan dan kayu jati">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kastem Furniture Jepara — Living With Style">
+<meta name="twitter:description" content="Furniture kayu solid &amp; rotan buatan tangan pengrajin Jepara.">
+<meta name="twitter:image" content="https://kastem-furniture-jepara.vercel.app/og-image.jpg">
+<meta name="theme-color" content="#17140F">
+<link rel="canonical" href="https://kastem-furniture-jepara.vercel.app/">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FurnitureStore",
+  "name":"Kastem Furniture Jepara",
+  "url":"https://kastem-furniture-jepara.vercel.app/",
+  "image":"https://kastem-furniture-jepara.vercel.app/og-image.jpg",
+  "logo":"https://kastem-furniture-jepara.vercel.app/icon-512.png",
+  "telephone":"+6282147777570",
+  "email":"kastemarchitecture@gmail.com",
+  "description":"Furniture kayu solid dan rotan buatan tangan pengrajin Jepara, untuk rumah, kafe, kantor, dan hotel.",
+  "address":{"@type":"PostalAddress","streetAddress":"Jl. Mulyoharjo No.21","addressLocality":"Jepara","addressRegion":"Jawa Tengah","addressCountry":"ID"},
+  "areaServed":"ID",
+  "parentOrganization":{"@type":"Organization","name":"PT. Kastem Pilar Perkasa","department":{"@type":"ProfessionalService","name":"ADITYARCH Studio & Build","url":"https://a-architecture-build.vercel.app/"}}
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -94,10 +125,48 @@
     transition:background .2s, transform .2s;
   }
   .nav-cta:hover{background:var(--rust-light); transform:translateY(-1px);}
-  @media(max-width:800px){
-    .nav-links a:not(.nav-cta-wrap){display:none;}
-    .nav{padding:16px 20px;}
+  .nav-ext{display:inline-flex; align-items:center; gap:6px; border-left:1px solid var(--line-on-dark); padding-left:26px;}
+  .nav-ext small{font-size:10px; font-weight:700; letter-spacing:.12em; color:#E8A87C;}
+  .nav-burger{display:none; width:44px; height:44px; border:1px solid rgba(242,235,223,.3); border-radius:50%; background:rgba(23,20,15,.35); color:var(--cream); align-items:center; justify-content:center; cursor:pointer;}
+  .nav-burger svg{width:20px; height:20px;}
+  @media(max-width:860px){
+    .nav-links{display:none;}
+    .nav-burger{display:inline-flex;}
+    .nav{padding:14px 20px;}
+    .nav.scrolled{padding:10px 20px;}
   }
+  .drawer{position:fixed; inset:0; z-index:700; background:rgba(17,15,11,.97); backdrop-filter:blur(8px);
+    display:flex; flex-direction:column; justify-content:center; padding:40px 28px;
+    opacity:0; pointer-events:none; transition:opacity .3s var(--ease);}
+  .drawer.open{opacity:1; pointer-events:auto;}
+  .drawer-close{position:absolute; top:16px; right:20px; width:44px; height:44px; border-radius:50%; border:1px solid rgba(242,235,223,.3); background:none; color:var(--cream); cursor:pointer; font-size:22px;}
+  .drawer a.d-link{font-family:'Archivo Black',sans-serif; font-size:34px; color:var(--cream); text-transform:uppercase; padding:12px 0; border-bottom:1px solid var(--line-on-dark); display:flex; align-items:baseline; gap:14px;}
+  .drawer a.d-link span{font-family:'Inter',sans-serif; font-size:12px; color:var(--rust-light); font-weight:700;}
+  .drawer .d-arch{margin-top:28px; display:block; border:1px solid var(--line-on-dark); border-radius:14px; padding:16px 18px; color:var(--cream);}
+  .drawer .d-arch small{display:block; font-size:11px; letter-spacing:.14em; font-weight:700; color:#E8A87C; margin-bottom:4px;}
+  .drawer .d-arch b{font-family:'Fraunces',serif; font-weight:600; font-size:19px;}
+  .drawer .btn{margin-top:18px; justify-content:center;}
+  body.no-scroll{overflow:hidden;}
+
+  /* ---------- design & build bridge ---------- */
+  .bridge{display:grid; grid-template-columns:1.05fr .95fr; border-radius:6px; overflow:hidden; background:var(--ink-soft); border:1px solid var(--line-on-dark);}
+  @media(max-width:900px){ .bridge{grid-template-columns:1fr;} }
+  .bridge-media{position:relative; min-height:420px;}
+  .bridge-media img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;}
+  @media(max-width:900px){ .bridge-media{min-height:260px;} }
+  .bridge-copy{padding:56px 48px;}
+  @media(max-width:600px){ .bridge-copy{padding:40px 24px;} }
+  .bridge-copy h2{font-size:clamp(30px,4vw,46px); text-transform:none; letter-spacing:0; margin-top:14px;}
+  .bridge-copy p{opacity:.8; margin-top:18px; line-height:1.65; font-size:16px;}
+  .bridge-steps{margin-top:28px; display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line-on-dark); border:1px solid var(--line-on-dark);}
+  @media(max-width:520px){ .bridge-steps{grid-template-columns:1fr;} }
+  .bridge-steps div{background:var(--ink-soft); padding:16px 14px;}
+  .bridge-steps b{display:block; font-family:'Archivo Black',sans-serif; font-size:13px; letter-spacing:.04em; color:var(--rust-light);}
+  .bridge-steps span{display:block; font-size:13px; opacity:.75; margin-top:6px; line-height:1.45;}
+  .bridge-cta{display:flex; flex-wrap:wrap; gap:12px; margin-top:30px;}
+  .bridge-tag{left:16px; bottom:16px;}
+  .loc-card a.map{display:inline-block; margin-top:14px; font-size:12px; font-weight:700; letter-spacing:.08em; color:var(--rust);}
+  .loc-card a.map:hover{text-decoration:underline;}
 
   /* ---------- buttons ---------- */
   .btn{
@@ -141,7 +210,7 @@
       linear-gradient(90deg, rgba(17,15,11,0.96) 0%, rgba(17,15,11,0.78) 34%, rgba(17,15,11,0.18) 62%, rgba(17,15,11,0.05) 100%),
       linear-gradient(0deg, rgba(17,15,11,0.75) 0%, rgba(17,15,11,0.05) 45%);
   }
-  .hero-inner{position:relative; z-index:2; width:100%; padding:150px 0 64px;}
+  .hero-inner{position:relative; z-index:2; width:100%; padding-top:150px; padding-bottom:64px;}
   .hero-top{display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:auto;}
   .hero-code{
     font-size:12px; font-weight:700; letter-spacing:0.14em; color:var(--cream);
@@ -338,8 +407,13 @@
 
   /* ---------- footer ---------- */
   footer{background:var(--ink); color:var(--cream); padding:70px 0 28px;}
-  .footer-top{display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:40px; padding-bottom:48px; border-bottom:1px solid var(--line-on-dark);}
-  @media(max-width:700px){ .footer-top{grid-template-columns:1fr; gap:32px;} }
+  .footer-top{display:grid; grid-template-columns:1.3fr 1fr 1fr 1.2fr; gap:40px; padding-bottom:48px; border-bottom:1px solid var(--line-on-dark);}
+  @media(max-width:900px){ .footer-top{grid-template-columns:1fr 1fr;} }
+  @media(max-width:560px){ .footer-top{grid-template-columns:1fr; gap:32px;} }
+  .footer-group a{display:block; border:1px solid var(--line-on-dark); border-radius:12px; padding:14px 16px; margin-bottom:10px; transition:border-color .2s;}
+  .footer-group a:hover{border-color:var(--rust-light);}
+  .footer-group a b{display:block; font-size:14px;}
+  .footer-group a span{display:block; font-size:12.5px; opacity:.6; margin-top:3px;}
   .footer-brand{font-family:'Archivo Black',sans-serif; font-size:20px;}
   .footer-brand span{color:var(--rust-light);}
   .footer-top p.small{opacity:0.6; font-size:14px; margin-top:14px; max-width:280px; line-height:1.6;}
@@ -378,12 +452,26 @@
     <a href="#koleksi">Koleksi</a>
     <a href="#material">Material</a>
     <a href="#lokasi">Lokasi</a>
+    <a class="nav-ext" href="https://a-architecture-build.vercel.app/" target="_blank" rel="noopener">Arsitek &amp; Build <small>↗</small></a>
     <a class="nav-cta" href="https://wa.me/6282147777570?text=halo%2C%20beri%20saya%20informasi%20tentang%20kastem%20furniture%20jepara" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12.04 2c-5.52 0-10 4.48-10 10 0 1.77.46 3.45 1.32 4.95L2 22l5.2-1.36a9.95 9.95 0 0 0 4.84 1.24h.01c5.52 0 10-4.48 10-10s-4.49-9.88-10.01-9.88zm0 18.17h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.1.81.83-3.02-.2-.31a8.18 8.18 0 0 1-1.26-4.35c0-4.52 3.68-8.2 8.22-8.2 4.53 0 8.21 3.68 8.21 8.2 0 4.53-3.68 8.2-8.21 8.2z"/></svg>
       WhatsApp
     </a>
   </div>
+  <button class="nav-burger" id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="drawer">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
 </nav>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <button class="drawer-close" id="drawerClose" aria-label="Tutup menu">×</button>
+  <a class="d-link" href="#koleksi"><span>01</span>Koleksi</a>
+  <a class="d-link" href="#material"><span>02</span>Material</a>
+  <a class="d-link" href="#design-build"><span>03</span>Design &amp; Build</a>
+  <a class="d-link" href="#lokasi"><span>04</span>Lokasi</a>
+  <a class="d-arch" href="https://a-architecture-build.vercel.app/" target="_blank" rel="noopener"><small>SATU GRUP · ADITYARCH STUDIO &amp; BUILD ↗</small><b>Arsitek, kontraktor &amp; interior</b></a>
+  <a class="btn btn-rust" href="https://wa.me/6282147777570?text=halo%2C%20beri%20saya%20informasi%20tentang%20kastem%20furniture%20jepara" target="_blank" rel="noopener">WhatsApp +62 821-4777-7570</a>
+</div>
 
 <!-- ============ HERO ============ -->
 <section class="hero" id="hero">
@@ -403,7 +491,7 @@
       </a>
       <a 
   class="btn btn-ghost-dark" 
-  href="katalog/katalog-kastem-2027.pdf.pdf"
+  href="katalog/katalog-kastem-2027.pdf"
   target="_blank"
   rel="noopener"
 >
@@ -415,7 +503,7 @@
   <div class="hero-chatcard reveal" id="heroChat">
     <div class="hero-chatcard-head"><span class="dot"></span><span>WHATSAPP BUSINESS</span></div>
     <div class="chat-bubble">Halo, beri saya informasi tentang Kastem Furniture Jepara</div>
-    <div class="chat-time">Terkirim ke +62 821-4777-7570</div>
+    <div class="chat-time">Contoh pesan · tinggal kirim ke +62 821-4777-7570</div>
   </div>
 </section>
 
@@ -636,6 +724,33 @@
   </div>
 </section>
 
+<!-- ============ DESIGN & BUILD (ADITYARCH) ============ -->
+<section class="sec sec-dark" id="design-build">
+  <div class="wrap">
+    <div class="bridge reveal">
+      <div class="bridge-media">
+        <img src="assets/adityarch-sanca-interior.jpg" alt="Interior restoran The Sanca, Jatirogo, dirancang dan dibangun ADITYARCH Studio &amp; Build" loading="lazy">
+        <span class="code-pill bridge-tag">PROYEK : <em>THE SANCA</em> · JATIROGO</span>
+      </div>
+      <div class="bridge-copy">
+        <div class="kicker-line"><span class="rule"></span><span class="eyebrow">SATU GRUP · ADITYARCH STUDIO &amp; BUILD</span></div>
+        <h2 class="display">Bukan cuma furniture.<br>Kami juga merancang &amp; <span class="accent" style="color:var(--rust-light);">membangun ruangnya.</span></h2>
+        <p>Kastem Furniture adalah workshop produksi ADITYARCH Studio &amp; Build, studio arsitek dan kontraktor di bawah PT. Kastem Pilar Perkasa. Rumah, kafe, resto, kantor, sampai hotel bisa dikerjakan dari gambar pertama hingga furniture terpasang, dengan satu penanggung jawab.</p>
+        <div class="bridge-steps">
+          <div><b>01 DESAIN</b><span>Arsitektur, 3D, DED &amp; RAB</span></div>
+          <div><b>02 BANGUN</b><span>Konstruksi &amp; renovasi</span></div>
+          <div><b>03 ISI</b><span>Interior &amp; furniture Jepara</span></div>
+        </div>
+        <div class="bridge-cta">
+          <a class="btn btn-rust" href="https://a-architecture-build.vercel.app/" target="_blank" rel="noopener">Lihat portofolio arsitektur
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a class="btn btn-ghost-dark" href="https://wa.me/6282147777570?text=halo%2C%20saya%20melihat%20katalog%20Kastem%20Furniture%20Jepara%20dan%20ingin%20konsultasi%20desain%20%26%20bangun%20%28arsitek%20%2B%20kontraktor%29%20untuk%20proyek%20saya" target="_blank" rel="noopener">Konsultasi Design &amp; Build</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ WORKSHOP ============ -->
 <section class="sec sec-sand">
   <div class="wrap">
@@ -662,22 +777,26 @@
       <div class="loc-card">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
         <h4>Jakarta</h4>
-        <p>RW.1, Lb. Bulus, Kec. Cilandak, Kota Jakarta Selatan, DKI Jakarta</p>
+        <p>Jl. H. Baun, Lebak Bulus, Kec. Cilandak, Jakarta Selatan</p>
+        <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.%20H.%20Baun%2C%20Lebak%20Bulus%2C%20Cilandak%2C%20Jakarta%20Selatan" target="_blank" rel="noopener">BUKA MAPS ↗</a>
       </div>
       <div class="loc-card">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
         <h4>Semarang</h4>
         <p>Jl. Gajahmada No.49, Kembangsari, Kec. Semarang Tengah, Jawa Tengah</p>
+        <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.%20Gajahmada%20No.49%2C%20Kembangsari%2C%20Semarang%20Tengah%2C%20Semarang" target="_blank" rel="noopener">BUKA MAPS ↗</a>
       </div>
       <div class="loc-card">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
         <h4>Balikpapan</h4>
-        <p>Teritip, Kec. Balikpapan Timur, Kota Balikpapan, Kalimantan Timur</p>
+        <p>Jl. Mulawarman, Lamaru, Kec. Balikpapan Timur, Kalimantan Timur</p>
+        <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.%20Mulawarman%2C%20Lamaru%2C%20Balikpapan%20Timur" target="_blank" rel="noopener">BUKA MAPS ↗</a>
       </div>
       <div class="loc-card">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg>
         <h4>Workshops</h4>
         <p>Jl. Mulyoharjo No.21, Jepara<br>Krajan, Blingoh, Kec. Donorojo, Jepara</p>
+        <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.%20Mulyoharjo%20No.21%2C%20Jepara" target="_blank" rel="noopener">BUKA MAPS ↗</a>
       </div>
     </div>
   </div>
@@ -691,7 +810,7 @@
       <h2 class="display cta-h2">Wujudkan<br>ruang <span class="accent" style="color:var(--rust-light);">Anda.</span></h2>
       <p class="cta-p">Satu pesan WhatsApp, dan tim kami akan bantu carikan ukuran, material, dan konfigurasi yang paling pas untuk ruang Anda — rumah, kafe, kantor, atau hotel.</p>
       <div class="cta-contact">
-        <a href="tel:+6282147777570">RA · +62 821-4777-7570</a>
+        <a href="tel:+6282147777570">+62 821-4777-7570 · WhatsApp &amp; telepon</a>
         <a href="mailto:kastemarchitecture@gmail.com">kastemarchitecture@gmail.com</a>
       </div>
     </div>
@@ -724,7 +843,9 @@
         <ul>
           <li><a href="#koleksi">Koleksi</a></li>
           <li><a href="#material">Material &amp; Craft</a></li>
+          <li><a href="#design-build">Design &amp; Build</a></li>
           <li><a href="#lokasi">Lokasi</a></li>
+          <li><a href="katalog/katalog-kastem-2027.pdf" target="_blank" rel="noopener">Katalog PDF 2027</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -734,9 +855,14 @@
           <li><a href="mailto:kastemarchitecture@gmail.com">kastemarchitecture@gmail.com</a></li>
         </ul>
       </div>
+      <div class="footer-col footer-group">
+        <h6>SATU GRUP</h6>
+        <a href="https://a-architecture-build.vercel.app/" target="_blank" rel="noopener"><b>ADITYARCH Studio &amp; Build ↗</b><span>Arsitek · Kontraktor · Interior</span></a>
+        <p class="small" style="margin-top:6px;">Lini usaha PT. Kastem Pilar Perkasa.</p>
+      </div>
     </div>
     <div class="footer-bottom">
-      <span>Kastem Furniture · Katalog 2027</span>
+      <span>© 2026 Kastem Furniture Jepara · workshop ADITYARCH Studio &amp; Build · PT. Kastem Pilar Perkasa</span>
       <span>Jepara — Jakarta — Semarang — Balikpapan</span>
     </div>
   </div>
@@ -752,6 +878,20 @@
   window.addEventListener('scroll', () => {
     nav.classList.toggle('scrolled', window.scrollY > 40);
   }, {passive:true});
+
+  // Mobile drawer
+  const burger = document.getElementById('burger');
+  const drawer = document.getElementById('drawer');
+  const setDrawer = (open) => {
+    drawer.classList.toggle('open', open);
+    drawer.setAttribute('aria-hidden', String(!open));
+    burger.setAttribute('aria-expanded', String(open));
+    document.body.classList.toggle('no-scroll', open);
+  };
+  burger.addEventListener('click', () => setDrawer(true));
+  document.getElementById('drawerClose').addEventListener('click', () => setDrawer(false));
+  drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setDrawer(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setDrawer(false); });
 
   // Scroll reveal
   const revealEls = document.querySelectorAll('.reveal');
