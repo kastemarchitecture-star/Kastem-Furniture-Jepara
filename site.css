@@ -473,3 +473,15 @@ button.btn{font-family:inherit;}
 .drawer{overflow-y:auto; justify-content:safe center;}
 .drawer a.d-link{font-size:clamp(22px,3.7svh,32px); padding:clamp(7px,1.2svh,12px) 0;}
 @media(max-height:760px){ .drawer .d-arch{margin-top:12px; padding:11px 16px;} }
+.works{display:grid; grid-template-columns:repeat(12,1fr); gap:28px 20px;}
+.works figure{min-width:0; display:flex; flex-direction:column;}
+.works img{width:100%; flex:1; min-height:0; object-fit:cover; border-radius:4px;}
+.works figcaption{font-size:14.5px; line-height:1.5; opacity:.8; margin-top:10px;}
+.w-a{grid-column:span 8; height:500px;} .w-b{grid-column:span 4; height:500px;}
+.w-c{grid-column:span 5; height:380px;} .w-d{grid-column:span 7; height:380px;}
+@media(max-width:760px){
+  .works{grid-template-columns:1fr; gap:24px;}
+  .works figure{grid-column:auto; height:auto;}
+  .works img{height:auto; aspect-ratio:16/10; flex:none;}
+  .w-b img{aspect-ratio:4/5;}
+}
