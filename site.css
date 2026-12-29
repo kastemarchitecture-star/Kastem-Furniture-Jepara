@@ -485,3 +485,9 @@ button.btn{font-family:inherit;}
   .works img{height:auto; aspect-ratio:16/10; flex:none;}
   .w-b img{aspect-ratio:4/5;}
 }
+
+.steps.join{grid-template-columns:repeat(4,1fr); margin-bottom:72px;}
+.steps.join li,.steps.join li::before{border-color:var(--rust); color:inherit;}
+.steps.join li::before{color:var(--rust);}
+@media(max-width:900px){ .steps.join{grid-template-columns:1fr 1fr;} }
+@media(max-width:560px){ .steps.join{grid-template-columns:1fr; margin-bottom:48px;} }
